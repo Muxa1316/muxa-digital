@@ -14,12 +14,22 @@
     <a href="#" class="logo">MUXA<span>.</span></a>
 
     <nav>
-        <a href="#services">Услуги</a>
-        <a href="#about">О студии</a>
-        <a href="#contact">Контакты</a>
+        <a href="#services" data-i18n="nav_services">Услуги</a>
+        <a href="#about" data-i18n="nav_about">О студии</a>
+        <a href="#contact" data-i18n="nav_contact">Контакты</a>
     </nav>
 
-    <a href="#contact" class="header-button">Обсудить проект ↗</a>
+    <div class="header-actions">
+        <div class="language-switch">
+            <button type="button" data-lang="ru">RU</button>
+            <button type="button" data-lang="en">EN</button>
+            <button type="button" data-lang="uz">UZ</button>
+        </div>
+
+        <a href="#contact" class="header-button" data-i18n="header_button">
+            Обсудить проект ↗
+        </a>
+    </div>
 </header>
 
 <main>
@@ -37,14 +47,14 @@
     </h1>
 
     <div class="hero-bottom">
-        <p>
+        <p data-i18n="hero_description">
             Создаём цифровые продукты,<br>
             автоматизируем процессы<br>
             и превращаем идеи в технологии.
         </p>
 
         <a href="#services" class="discover">
-            ИССЛЕДОВАТЬ УСЛУГИ
+            <span data-i18n="discover">ИССЛЕДОВАТЬ УСЛУГИ</span>
             <span>↓</span>
         </a>
     </div>
@@ -58,51 +68,51 @@
         <span>OUR SERVICES</span>
     </div>
 
-    <h2>OUR EXPERTISE<span>.</span></h2>
+    <h2 data-i18n="services_title">OUR EXPERTISE<span>.</span></h2>
 
     <div class="service-list">
 
-        <article class="service">
+        <article class="service" data-service="Telegram Development">
             <span class="number">01</span>
             <div>
                 <h3>Telegram Development</h3>
-                <p>Разработка Telegram-ботов и Mini Apps.</p>
+                <p data-i18n="service_telegram">Разработка Telegram-ботов и Mini Apps.</p>
             </div>
             <span class="arrow">↗</span>
         </article>
 
-        <article class="service">
+        <article class="service" data-service="AI Solutions">
             <span class="number">02</span>
             <div>
                 <h3>AI Solutions</h3>
-                <p>Интеграция искусственного интеллекта.</p>
+                <p data-i18n="service_ai">Интеграция искусственного интеллекта.</p>
             </div>
             <span class="arrow">↗</span>
         </article>
 
-        <article class="service">
+        <article class="service" data-service="Python Development">
             <span class="number">03</span>
             <div>
                 <h3>Python Development</h3>
-                <p>Программы, скрипты и индивидуальные решения.</p>
+                <p data-i18n="service_python">Программы, скрипты и индивидуальные решения.</p>
             </div>
             <span class="arrow">↗</span>
         </article>
 
-        <article class="service">
+        <article class="service" data-service="Business Automation">
             <span class="number">04</span>
             <div>
                 <h3>Business Automation</h3>
-                <p>Автоматизация бизнес-процессов.</p>
+                <p data-i18n="service_automation">Автоматизация бизнес-процессов.</p>
             </div>
             <span class="arrow">↗</span>
         </article>
 
-        <article class="service">
+        <article class="service" data-service="Web Development">
             <span class="number">05</span>
             <div>
                 <h3>Web Development</h3>
-                <p>Современные сайты и веб-приложения.</p>
+                <p data-i18n="service_web">Современные сайты и веб-приложения.</p>
             </div>
             <span class="arrow">↗</span>
         </article>
@@ -118,7 +128,7 @@
 
     <h2>THINK<br>BEYOND<br><span>LIMITS.</span></h2>
 
-    <p>
+    <p data-i18n="about_description">
         MUXA DIGITAL — независимая цифровая студия,
         создающая технологические решения для бизнеса.
         От первой идеи до готового продукта.
@@ -133,9 +143,11 @@
 
     <h2>HAVE A<br><span>PROJECT?</span></h2>
 
-    <p>Есть идея? Давай превратим её в реальность.</p>
+    <p data-i18n="contact_description">
+        Есть идея? Давай превратим её в реальность.
+    </p>
 
-    <a href="#orderModal" class="contact-button">
+    <a href="#orderModal" class="contact-button" data-i18n="contact_button">
         ОБСУДИТЬ ПРОЕКТ ↗
     </a>
 </section>
@@ -150,45 +162,70 @@
 
 <div class="modal" id="orderModal">
     <div class="modal-box">
-        <button class="modal-close" type="button">&times;</button>
+        <button class="modal-close" type="button" aria-label="Close">&times;</button>
 
-        <div class="hero-label">MUXA DIGITAL / NEW PROJECT</div>
+        <div class="hero-label" data-i18n="modal_label">MUXA DIGITAL / NEW PROJECT</div>
 
-        <h2>LET'S<br>CREATE.</h2>
+        <h2 data-i18n="modal_title">LET'S<br>CREATE.</h2>
 
         <form id="orderForm">
-            <label for="clientName">ВАШЕ ИМЯ</label>
-            <input id="clientName" required maxlength="80"
-                   placeholder="Как к вам обращаться?">
+            <label for="clientName" data-i18n="label_name">ВАШЕ ИМЯ</label>
+            <input
+                id="clientName"
+                required
+                maxlength="80"
+                data-i18n-placeholder="placeholder_name"
+                placeholder="Как к вам обращаться?"
+            >
 
-            <label for="clientContact">ТЕЛЕГРАМ ИЛИ ДРУГОЙ КОНТАКТ</label>
-            <input id="clientContact" required maxlength="120"
-                   placeholder="@username или контакт">
+            <label for="clientContact" data-i18n="label_contact">
+                ТЕЛЕГРАМ ИЛИ ДРУГОЙ КОНТАКТ
+            </label>
+            <input
+                id="clientContact"
+                required
+                maxlength="120"
+                data-i18n-placeholder="placeholder_contact"
+                placeholder="@username или контакт"
+            >
 
-            <label for="serviceSelect">УСЛУГА</label>
+            <label for="serviceSelect" data-i18n="label_service">УСЛУГА</label>
             <select id="serviceSelect" required>
-                <option value="">Выберите услугу</option>
-                <option>Telegram Development</option>
-                <option>AI Solutions</option>
-                <option>Python Development</option>
-                <option>Business Automation</option>
-                <option>Web Development</option>
-                <option>Individual Project</option>
+                <option value="" data-i18n="select_service">Выберите услугу</option>
+                <option value="Telegram Development">Telegram Development</option>
+                <option value="AI Solutions">AI Solutions</option>
+                <option value="Python Development">Python Development</option>
+                <option value="Business Automation">Business Automation</option>
+                <option value="Web Development">Web Development</option>
+                <option value="Individual Project" data-i18n="individual_project">
+                    Индивидуальный проект
+                </option>
             </select>
 
-            <label for="description">ОПИШИТЕ ПРОЕКТ</label>
-            <textarea id="description" required maxlength="1500"
-                      placeholder="Что необходимо разработать?"></textarea>
+            <label for="description" data-i18n="label_description">
+                ОПИШИТЕ ПРОЕКТ
+            </label>
+            <textarea
+                id="description"
+                required
+                maxlength="1500"
+                data-i18n-placeholder="placeholder_description"
+                placeholder="Что необходимо разработать?"
+            ></textarea>
 
-            <button class="modal-submit" type="submit">
+            <button class="modal-submit" type="submit" data-i18n="submit_button">
                 ОТПРАВИТЬ ЗАЯВКУ ↗
             </button>
 
-            <p class="form-note" id="formMessage">
+            <p class="form-note" id="formMessage" data-i18n="form_note">
                 Заполните форму, чтобы отправить заявку.
             </p>
         </form>
     </div>
+</div>
+
+</body>
+</html>
 </div>
 
 </body>
