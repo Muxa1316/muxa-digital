@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080808">
+    <title>MUXA DIGITAL — Creative Technology Studio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+<header class="header">
+    <a href="#" class="logo">MUXA<span>.</span></a>
+
+    <nav>
+        <a href="#services">Услуги</a>
+        <a href="#about">О студии</a>
+        <a href="#contact">Контакты</a>
+    </nav>
+
+    <a href="#contact" class="header-button">Обсудить проект ↗</a>
+</header>
+
+<main>
+
+<section class="hero">
+    <div class="hero-label">
+        <span class="status"></span>
+        DIGITAL STUDIO — AVAILABLE FOR PROJECTS
+    </div>
+
+    <h1>
+        WE BUILD<br>
+        <span>DIGITAL</span><br>
+        FUTURE.
+    </h1>
+
+    <div class="hero-bottom">
+        <p>
+            Создаём цифровые продукты,<br>
+            автоматизируем процессы<br>
+            и превращаем идеи в технологии.
+        </p>
+
+        <a href="#services" class="discover">
+            ИССЛЕДОВАТЬ УСЛУГИ
+            <span>↓</span>
+        </a>
+    </div>
+
+    <div class="hero-index">01 / 04</div>
+</section>
+
+<section class="services" id="services">
+    <div class="section-top">
+        <span>01 — WHAT WE DO</span>
+        <span>OUR SERVICES</span>
+    </div>
+
+    <h2>OUR EXPERTISE<span>.</span></h2>
+
+    <div class="service-list">
+
+        <article class="service">
+            <span class="number">01</span>
+            <div>
+                <h3>Telegram Development</h3>
+                <p>Разработка Telegram-ботов и Mini Apps.</p>
+            </div>
+            <span class="arrow">↗</span>
+        </article>
+
+        <article class="service">
+            <span class="number">02</span>
+            <div>
+                <h3>AI Solutions</h3>
+                <p>Интеграция искусственного интеллекта.</p>
+            </div>
+            <span class="arrow">↗</span>
+        </article>
+
+        <article class="service">
+            <span class="number">03</span>
+            <div>
+                <h3>Python Development</h3>
+                <p>Программы, скрипты и индивидуальные решения.</p>
+            </div>
+            <span class="arrow">↗</span>
+        </article>
+
+        <article class="service">
+            <span class="number">04</span>
+            <div>
+                <h3>Business Automation</h3>
+                <p>Автоматизация бизнес-процессов.</p>
+            </div>
+            <span class="arrow">↗</span>
+        </article>
+
+        <article class="service">
+            <span class="number">05</span>
+            <div>
+                <h3>Web Development</h3>
+                <p>Современные сайты и веб-приложения.</p>
+            </div>
+            <span class="arrow">↗</span>
+        </article>
+
+    </div>
+</section>
+
+<section class="about" id="about">
+    <div class="section-top">
+        <span>02 — ABOUT US</span>
+        <span>THE STUDIO</span>
+    </div>
+
+    <h2>THINK<br>BEYOND<br><span>LIMITS.</span></h2>
+
+    <p>
+        MUXA DIGITAL — независимая цифровая студия,
+        создающая технологические решения для бизнеса.
+        От первой идеи до готового продукта.
+    </p>
+</section>
+
+<section class="contact" id="contact">
+    <div class="section-top">
+        <span>03 — CONTACT</span>
+        <span>LET'S TALK</span>
+    </div>
+
+    <h2>HAVE A<br><span>PROJECT?</span></h2>
+
+    <p>Есть идея? Давай превратим её в реальность.</p>
+
+    <a href="#orderModal" class="contact-button">
+        ОБСУДИТЬ ПРОЕКТ ↗
+    </a>
+</section>
+
+</main>
+
+<footer>
+    <a href="#" class="logo">MUXA<span>.</span></a>
+    <p>© 2026 MUXA DIGITAL. ALL RIGHTS RESERVED.</p>
+    <span>BUILT FOR THE FUTURE.</span>
+</footer>
+
+<div class="modal" id="orderModal">
+    <div class="modal-box">
+        <button class="modal-close" type="button">&times;</button>
+
+        <div class="hero-label">MUXA DIGITAL / NEW PROJECT</div>
+
+        <h2>LET'S<br>CREATE.</h2>
+
+        <form id="orderForm">
+            <label for="clientName">ВАШЕ ИМЯ</label>
+            <input id="clientName" required maxlength="80"
+                   placeholder="Как к вам обращаться?">
+
+            <label for="clientContact">ТЕЛЕГРАМ ИЛИ ДРУГОЙ КОНТАКТ</label>
+            <input id="clientContact" required maxlength="120"
+                   placeholder="@username или контакт">
+
+            <label for="serviceSelect">УСЛУГА</label>
+            <select id="serviceSelect" required>
+                <option value="">Выберите услугу</option>
+                <option>Telegram Development</option>
+                <option>AI Solutions</option>
+                <option>Python Development</option>
+                <option>Business Automation</option>
+                <option>Web Development</option>
+                <option>Individual Project</option>
+            </select>
+
+            <label for="description">ОПИШИТЕ ПРОЕКТ</label>
+            <textarea id="description" required maxlength="1500"
+                      placeholder="Что необходимо разработать?"></textarea>
+
+            <button class="modal-submit" type="submit">
+                ОТПРАВИТЬ ЗАЯВКУ ↗
+            </button>
+
+            <p class="form-note" id="formMessage">
+                Заполните форму, чтобы отправить заявку.
+            </p>
+        </form>
+    </div>
+</div>
+
+</body>
+</html>
