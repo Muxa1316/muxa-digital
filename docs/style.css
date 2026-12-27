@@ -1,0 +1,531 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --bg: #080808;
+    --white: #f4f4f4;
+    --gray: #777;
+    --line: #252525;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--white);
+    font-family: 'Manrope', sans-serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.header {
+    height: 90px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--line);
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+.logo span, h2 span {
+    color: #929292;
+}
+
+nav {
+    display: flex;
+    gap: 40px;
+}
+
+nav a, .header-button {
+    font-size: 12px;
+    color: #aaa;
+    transition: .3s;
+}
+
+nav a:hover, .header-button:hover {
+    color: white;
+}
+
+.header-button {
+    border: 1px solid #444;
+    padding: 13px 20px;
+}
+
+.hero {
+    min-height: 760px;
+    padding: 110px 10% 70px;
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 75% 45%,
+        rgba(110,110,110,.12), transparent 45%);
+}
+
+.hero-label, .section-top {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--gray);
+}
+
+.status {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    background: #bcbcbc;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.hero h1 {
+    font-size: clamp(75px, 12vw, 170px);
+    line-height: .84;
+    letter-spacing: -12px;
+    font-weight: 800;
+    margin-top: 75px;
+}
+
+.hero h1 span {
+    color: #777;
+}
+
+.hero-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-top: 65px;
+}
+
+.hero-bottom p {
+    color: #999;
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+.discover {
+    font-size: 10px;
+    letter-spacing: 2px;
+    border-bottom: 1px solid #666;
+    padding-bottom: 12px;
+}
+
+.discover span {
+    margin-left: 25px;
+}
+
+.hero-index {
+    position: absolute;
+    right: 7%;
+    top: 50%;
+    color: #666;
+    font-size: 11px;
+}
+
+.services, .about, .contact {
+    padding: 120px 10%;
+    border-top: 1px solid var(--line);
+}
+
+.section-top {
+    display: flex;
+    justify-content: space-between;
+}
+
+h2 {
+    font-size: clamp(55px, 9vw, 115px);
+    line-height: .95;
+    letter-spacing: -7px;
+    margin: 70px 0;
+}
+
+.service {
+    min-height: 115px;
+    display: flex;
+    align-items: center;
+    border-top: 1px solid var(--line);
+    transition: .3s;
+    padding: 20px 10px;
+}
+
+.service:hover {
+    padding-left: 25px;
+    background: #111;
+}
+
+.number {
+    color: #666;
+    font-size: 11px;
+    width: 70px;
+}
+
+.service h3 {
+    font-size: 21px;
+    font-weight: 600;
+}
+
+.service p {
+    color: #777;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+.arrow {
+    margin-left: auto;
+    font-size: 25px;
+    color: #777;
+}
+
+.about {
+    background: #101010;
+}
+
+.about h2 {
+    font-size: clamp(75px, 12vw, 155px);
+}
+
+.about p, .contact p {
+    max-width: 400px;
+    color: #888;
+    font-size: 14px;
+    line-height: 2;
+}
+
+.contact h2 {
+    font-size: clamp(75px, 12vw, 155px);
+}
+
+.contact-button {
+    display: inline-block;
+    border: 1px solid #777;
+    padding: 20px 30px;
+    margin-top: 40px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    transition: .3s;
+}
+
+.contact-button:hover {
+    background: white;
+    color: black;
+}
+
+footer {
+    min-height: 110px;
+    padding: 30px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid var(--line);
+}
+
+footer p, footer > span {
+    font-size: 9px;
+    color: #666;
+    letter-spacing: 1px;
+}
+
+@media(max-width: 700px) {
+    .header {
+        padding: 0 6%;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .header-button {
+        font-size: 10px;
+        padding: 10px;
+    }
+
+    .hero {
+        min-height: 650px;
+        padding: 100px 7% 50px;
+    }
+
+    .hero h1 {
+        letter-spacing: -6px;
+        margin-top: 65px;
+    }
+
+    .hero-bottom {
+        align-items: start;
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .services, .about, .contact {
+        padding: 85px 7%;
+    }
+
+    h2 {
+        letter-spacing: -4px;
+    }
+
+    .service h3 {
+        font-size: 15px;
+    }
+
+    .number {
+        width: 40px;
+    }
+
+    footer {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+}
+
+
+/* ===== MUXA DIGITAL PREMIUM UPGRADE ===== */
+
+::selection {
+    background: #fff;
+    color: #000;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(8, 8, 8, .88);
+    backdrop-filter: blur(20px);
+}
+
+.logo {
+    transition: .3s;
+}
+
+.logo:hover {
+    letter-spacing: 1px;
+}
+
+.hero {
+    isolation: isolate;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 500px;
+    height: 500px;
+    border: 1px solid rgba(255,255,255,.07);
+    border-radius: 50%;
+    right: -150px;
+    top: 100px;
+    box-shadow:
+        0 0 0 60px rgba(255,255,255,.015),
+        0 0 0 120px rgba(255,255,255,.01);
+    animation: orbit 20s linear infinite;
+}
+
+@keyframes orbit {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.hero h1 {
+    position: relative;
+    z-index: 2;
+}
+
+.hero h1 span {
+    background: linear-gradient(
+        110deg,
+        #fff 10%,
+        #777 45%,
+        #ddd 70%,
+        #666 100%
+    );
+    background-size: 200%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    animation: shine 6s linear infinite;
+}
+
+@keyframes shine {
+    to { background-position: 200% center; }
+}
+
+.service {
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+
+.service::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background: white;
+    transition: width .4s;
+}
+
+.service:hover::after {
+    width: 100%;
+}
+
+.service:hover .arrow {
+    transform: translate(5px, -5px);
+    color: white;
+}
+
+.arrow {
+    transition: .3s;
+}
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity .8s ease, transform .8s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* PROJECT MODAL */
+
+.modal {
+    position: fixed;
+    inset: 0;
+    z-index: 500;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(0,0,0,.85);
+    backdrop-filter: blur(15px);
+}
+
+.modal.active {
+    display: flex;
+    animation: fadeIn .3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.modal-box {
+    width: 100%;
+    max-width: 520px;
+    padding: 45px;
+    background: #111;
+    border: 1px solid #333;
+    position: relative;
+}
+
+.modal-box h2 {
+    font-size: 38px;
+    letter-spacing: -2px;
+    margin: 25px 0;
+}
+
+.modal-close {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.modal-box label {
+    display: block;
+    color: #888;
+    font-size: 11px;
+    margin: 20px 0 8px;
+}
+
+.modal-box input,
+.modal-box textarea,
+.modal-box select {
+    width: 100%;
+    background: #080808;
+    border: 1px solid #333;
+    color: white;
+    padding: 15px;
+    font: inherit;
+    outline: none;
+}
+
+.modal-box input:focus,
+.modal-box textarea:focus,
+.modal-box select:focus {
+    border-color: #aaa;
+}
+
+.modal-box textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.modal-submit {
+    width: 100%;
+    margin-top: 25px;
+    padding: 18px;
+    background: white;
+    color: black;
+    border: none;
+    font-weight: 800;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.modal-submit:hover {
+    background: #aaa;
+}
+
+.form-note {
+    color: #666;
+    font-size: 10px;
+    line-height: 1.6;
+    margin-top: 15px;
+}
+
+.contact-button {
+    cursor: pointer;
+}
+
+@media(max-width: 700px) {
+    .modal-box {
+        padding: 30px 22px;
+    }
+
+    .modal-box h2 {
+        font-size: 30px;
+    }
+
+    .hero::before {
+        right: -350px;
+    }
+}
